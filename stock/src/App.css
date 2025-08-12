@@ -1,0 +1,42 @@
+/* Background for login page */
+.bg-login {
+  width: 100vw;
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f")
+    no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  width: 350px;
+}
+
+.input-glass {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+}
+
+/* Dashboard styles */
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.dashboard-img {
+  width: 100%;
+  max-width: 1200px;
+  height: auto;
+  object-fit: cover;
+}
+
+.dashboard-content {
+  margin-top: 20px;
+}
